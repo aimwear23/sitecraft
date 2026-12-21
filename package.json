@@ -1,0 +1,16 @@
+{
+  "name": "sitecraft",
+  "version": "0.1.0",
+  "description": "Agent skill for designing websites that look chosen for their audience, not generated, plus a zero-dependency checker that flags default-AI design habits, accessibility and layout problems and screenshots pages at desktop, tablet and phone sizes.",
+  "type": "module",
+  "license": "MIT",
+  "author": "aimwear23",
+  "bin": { "sitecraft": "scripts/cli.mjs" },
+  "engines": { "node": ">=20" },
+  "files": ["scripts", "references", "templates", "SKILL.md", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/lint.test.mjs",
+    "lint:examples": "node scripts/cli.mjs lint examples"
+  },
+  "keywords": ["agent-skills", "claude-skills", "web-design", "frontend", "landing-page", "design-review", "accessibility", "ai-slop", "lint", "screenshots"]
+}

@@ -1,0 +1,39 @@
+/* Put the direction card from site.md here first. Everything else uses these tokens. */
+:root {
+  --ground: #f2efe8;   /* page background, from the chosen material */
+  --ink: #1d1b18;      /* body text */
+  --accent: #a8361f;   /* the one colour that means "act here" */
+  --quiet: #6b655c;    /* lines and secondary text: a tint, not a grey */
+
+  --display: Georgia, serif;          /* replace with the world's display face */
+  --text: "Helvetica Neue", Arial, sans-serif;  /* replace with the text face */
+
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-1: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --step-2: clamp(1.6rem, 1.3rem + 1.4vw, 2.4rem);
+  --step-3: clamp(2.2rem, 1.5rem + 3.2vw, 4rem);
+  --step-4: clamp(2.8rem, 1.6rem + 6vw, 7rem);
+  --gap: clamp(16px, 2.5vw, 32px);
+  --section: clamp(64px, 9vw, 128px);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 var(--step-0)/1.6 var(--text); }
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; margin: 0; text-wrap: balance; }
+h1 { font-size: var(--step-4); }
+h2 { font-size: var(--step-3); }
+p { margin: 0; max-width: 65ch; text-wrap: pretty; }
+a { color: var(--accent); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 16px; top: 16px; background: var(--ground); padding: 8px 12px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: var(--gap); padding: 16px clamp(16px, 5vw, 72px); }
+.top nav { display: flex; gap: var(--gap); }
+section { padding: var(--section) clamp(16px, 5vw, 72px); }
+.lede { font-size: var(--step-1); margin-top: 20px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; margin-top: 28px; background: var(--accent); color: var(--ground); text-decoration: none; font-weight: 700; border-radius: 4px; transition: transform 140ms var(--ease); }
+.btn:active { transform: translateY(1px); }
+.foot { padding: 40px clamp(16px, 5vw, 72px); color: var(--quiet); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,4 @@
+node_modules/
+.sitecraft/
+out/
+.DS_Store

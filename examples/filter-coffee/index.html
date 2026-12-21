@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Malleshwaram Coffee Works · Filter coffee powder, roasted every morning</title>
+<meta name="description" content="Filter coffee powder roasted every morning in Malleshwaram and ground to order. 250 g, 500 g and 1 kg packets, delivered the same day in north Bangalore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Public+Sans:wght@400;500;700&family=Noto+Sans+Kannada:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#order">Skip to ordering</a>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Malleshwaram Coffee Works, home">M·C·W</a>
+  <nav aria-label="Main">
+    <a href="#order">Order</a>
+    <a href="#blends">Blends</a>
+    <a href="#delivery">Delivery</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="top">
+  <!-- 1. Opening: the packet -->
+  <section class="open">
+    <figure class="packet" aria-hidden="true">
+      <div class="packet-inner">
+        <p class="pk-kn" lang="kn">ಕಾಫಿ ಪುಡಿ</p>
+        <p class="pk-name">Malleshwaram<br>Coffee Works</p>
+        <p class="pk-rule">Pure filter coffee · Est. 8th Cross</p>
+        <p class="pk-weight"><span>500</span>g</p>
+        <p class="pk-small">Roasted &amp; ground on the date stamped below</p>
+        <p class="pk-stamp"><time datetime="2026-12-21">21 DEC</time></p>
+      </div>
+    </figure>
+    <div class="open-copy">
+      <h1>Filter coffee powder, roasted this morning in Malleshwaram.</h1>
+      <p class="lede">Ground to order and packed while it is still warm. Delivered the same day across north Bangalore, or picked up at the counter.</p>
+      <div class="actions">
+        <a class="btn" href="#order">Choose a packet</a>
+        <a class="link" href="#visit">Shop hours</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Today's roast board -->
+  <section class="board" aria-labelledby="board-h">
+    <h2 id="board-h">On the roaster today</h2>
+    <ol class="roasts">
+      <li><time>6:10</time><span>Peaberry 100</span><em>Out of the drum</em></li>
+      <li><time>7:40</time><span>House 80/20</span><em>Out of the drum</em></li>
+      <li><time>9:15</time><span>Strong 70/30</span><em>Cooling</em></li>
+      <li><time>11:00</time><span>House 80/20</span><em>Next batch</em></li>
+    </ol>
+    <p class="note">Sample times. The real board is updated by the roaster each morning.</p>
+  </section>
+
+  <!-- 3. Order: the scale -->
+  <section class="order" id="order" aria-labelledby="order-h">
+    <div class="order-text">
+      <h2 id="order-h">Pick a blend and a weight</h2>
+      <p>Most homes go through 500 g in two to three weeks. Powder tastes best within a month of roasting, so smaller and more often is better than one big packet.</p>
+    </div>
+    <form class="picker" id="picker">
+      <fieldset>
+        <legend>Blend</legend>
+        <label><input type="radio" name="blend" value="Peaberry 100" checked> <b>Peaberry 100</b> <small>No chicory</small></label>
+        <label><input type="radio" name="blend" value="House 80/20"> <b>House 80/20</b> <small>The usual</small></label>
+        <label><input type="radio" name="blend" value="Strong 70/30"> <b>Strong 70/30</b> <small>For milk-heavy cups</small></label>
+      </fieldset>
+      <fieldset>
+        <legend>Weight</legend>
+        <div class="weights">
+          <label><input type="radio" name="weight" value="250" checked><span>250 g</span></label>
+          <label><input type="radio" name="weight" value="500"><span>500 g</span></label>
+          <label><input type="radio" name="weight" value="1000"><span>1 kg</span></label>
+        </div>
+      </fieldset>
+      <div class="scale" aria-hidden="true">
+        <div class="beam" id="beam"><div class="pan pan-l"><i></i></div><div class="pan pan-r"><i></i></div></div>
+        <div class="post"></div>
+        <div class="base"></div>
+      </div>
+      <output class="price" id="price" for="picker" aria-live="polite">₹220</output>
+      <p class="note">Sample prices.</p>
+      <a class="btn" id="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%27d%20like%20250%20g%20of%20Peaberry%20100">Order on WhatsApp</a>
+    </form>
+  </section>
+
+  <!-- 4. How it's roasted: one big line + the steps -->
+  <section class="how" aria-labelledby="how-h">
+    <p class="big" id="how-h">Roasted at 6. Ground when you order. In your kitchen by evening.</p>
+    <ol class="steps">
+      <li><h3>Roast</h3><p>Green beans from two estates in Chikmagalur, roasted in a 15 kg drum from 6 AM.</p></li>
+      <li><h3>Rest</h3><p>Beans rest for a few hours so the grind is even and the decoction is not sour.</p></li>
+      <li><h3>Grind to order</h3><p>Ground fine for a steel filter when your order comes in, then sealed in a lined paper packet.</p></li>
+    </ol>
+  </section>
+
+  <!-- 5. Blends compared -->
+  <section class="blends" id="blends" aria-labelledby="blends-h">
+    <h2 id="blends-h">The three blends</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">Blend</th><th scope="col">Coffee : chicory</th><th scope="col">Tastes</th><th scope="col">250 g</th><th scope="col">500 g</th><th scope="col">1 kg</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Peaberry 100</th><td>100 : 0</td><td>Bright, a little fruity, thinner decoction</td><td>₹220</td><td>₹420</td><td>₹800</td></tr>
+          <tr><th scope="row">House 80/20</th><td>80 : 20</td><td>Round and strong, the classic tumbler cup</td><td>₹185</td><td>₹350</td><td>₹670</td></tr>
+          <tr><th scope="row">Strong 70/30</th><td>70 : 30</td><td>Dark and bitter, holds up to lots of milk</td><td>₹165</td><td>₹320</td><td>₹610</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Sample prices. Chicory is roasted separately and blended at grinding.</p>
+  </section>
+
+  <!-- 6. A customer's words -->
+  <section class="voice" aria-label="What a regular says">
+    <blockquote>
+      <p>“My father has had the 80/20 from this counter since the eighties. Now I order it for him on WhatsApp and it reaches Rajajinagar before his evening coffee.”</p>
+      <footer>Sample review. Replace with a real one from a customer who agrees to be quoted.</footer>
+    </blockquote>
+  </section>
+
+  <!-- 7. Delivery -->
+  <section class="delivery" id="delivery" aria-labelledby="delivery-h">
+    <h2 id="delivery-h">Same-day delivery</h2>
+    <p>Order before 2 PM and it arrives the same evening. ₹30 delivery, free over 1 kg.</p>
+    <ul class="areas">
+      <li>Malleshwaram <span>560003</span></li><li>Rajajinagar <span>560010</span></li><li>Sadashivanagar <span>560080</span></li>
+      <li>Seshadripuram <span>560020</span></li><li>Vyalikaval <span>560003</span></li><li>Yeshwanthpur <span>560022</span></li>
+      <li>Basaveshwaranagar <span>560079</span></li><li>Mathikere <span>560054</span></li><li>Sanjay Nagar <span>560094</span></li>
+      <li>RT Nagar <span>560032</span></li>
+    </ul>
+  </section>
+
+  <!-- 8. Visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <h2 id="visit-h">Come to the counter</h2>
+    <dl class="hours">
+      <div><dt>Mornings</dt><dd>6:30 AM to 1 PM</dd></div>
+      <div><dt>Evenings</dt><dd>4 to 8:30 PM</dd></div>
+      <div><dt>Closed</dt><dd>Tuesdays</dd></div>
+    </dl>
+    <address>12, 8th Cross, Malleshwaram, Bangalore 560003 <span class="note">(sample address)</span></address>
+    <p>You can smell the roast from the corner. Bring your own tin and we'll fill it.</p>
+  </section>
+
+  <!-- 9. Questions -->
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions people ask</h2>
+    <details><summary>How fine is the grind?</summary><p>Fine enough for a two-part steel filter, the standard South Indian one. Tell us if you use a coffee maker or a French press and we'll grind coarser.</p></details>
+    <details><summary>How long does a packet stay fresh?</summary><p>Best within four weeks of the date on the stamp. Keep it folded shut in a steel tin, away from the stove.</p></details>
+    <details><summary>Can I pay at the door?</summary><p>Yes: UPI or cash on delivery.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot-name">Malleshwaram Coffee Works</p>
+  <p>A made-up shop for the sitecraft example. Names, prices, numbers and the address are samples.</p>
+</footer>
+
+<script src="scale.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Open Sky Night · Saturday 16 January · free telescopes north of Bangalore</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#top">Open Sky Night</a>
+  <nav aria-label="Main"><a href="#see">What you’ll see</a><a href="#night">The night</a><a href="#bring">Bring</a><a class="nav-cta" href="#register">Register</a></nav>
+</header>
+
+<main id="top">
+  <section class="open">
+    <div class="open-copy">
+      <h1>Look through a telescope for the first time.</h1>
+      <p class="when"><time datetime="2027-01-16T19:00">Saturday 16 January, 7 to 11:30 PM</time><br>A dark field 30 km north of Bangalore. Free.</p>
+      <p class="lede">Twelve telescopes, volunteers who will show you where to look, and a new-moon sky with no city glow. Buses leave Hebbal at 6 PM.</p>
+      <a class="btn" href="#register">Register for a bus seat</a>
+      <p class="seats"><b>120</b> seats · children welcome with an adult</p>
+    </div>
+    <figure class="plani" aria-label="Planisphere showing the sky at 9 PM on 16 January: Orion high in the east, Jupiter near Taurus.">
+      <svg viewBox="-210 -210 420 420" role="img" aria-hidden="true">
+        <defs><clipPath id="sky"><circle r="170"/></clipPath></defs>
+        <circle class="rim" r="200"/>
+        <g class="ticks" id="ticks"></g>
+        <g id="disc" clip-path="url(#sky)">
+          <circle class="sky" r="170"/>
+          <g class="grid"><circle r="56"/><circle r="113"/><line x1="-170" y1="0" x2="170" y2="0"/><line x1="0" y1="-170" x2="0" y2="170"/></g>
+          <g id="stars"></g>
+          <g class="orion">
+            <polyline points="-40,-74 -22,-38 -8,-30 6,-22 22,-12 42,-46"/>
+            <polyline points="-22,-38 -30,4"/><polyline points="22,-12 30,24"/>
+            <circle class="bright" cx="-40" cy="-74" r="4.2"/><circle class="bright" cx="42" cy="-46" r="3.6"/>
+            <circle cx="-8" cy="-30" r="2.4"/><circle cx="6" cy="-22" r="2.4"/><circle cx="-22" cy="-38" r="2.6"/><circle cx="22" cy="-12" r="2.6"/>
+            <circle cx="-30" cy="4" r="2.8"/><circle class="bright" cx="30" cy="24" r="3.8"/>
+            <text x="-26" y="-92">ORION</text>
+          </g>
+          <g class="jupiter"><circle cx="96" cy="-70" r="5.5"/><text x="88" y="-80" text-anchor="end">Jupiter</text></g>
+          <g class="pleiades"><circle cx="122" cy="-18" r="1.6"/><circle cx="127" cy="-14" r="1.4"/><circle cx="119" cy="-11" r="1.3"/><circle cx="125" cy="-8" r="1.5"/><circle cx="131" cy="-19" r="1.2"/><text x="136" y="16" text-anchor="end">Pleiades</text></g>
+        </g>
+        <circle class="horizon" r="170"/>
+        <text class="dir" y="-178">N</text><text class="dir" y="190">S</text><text class="dir" x="-186" y="5">E</text><text class="dir" x="186" y="5">W</text>
+      </svg>
+      <figcaption>The sky at 9 PM on the night</figcaption>
+    </figure>
+  </section>
+
+  <section class="see" id="see" aria-labelledby="see-h">
+    <h2 id="see-h">What you’ll see</h2>
+    <ol class="plates">
+      <li>
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="34" class="ring"/><path d="M28 50h64M27 62h66M30 73h60" class="band"/><circle cx="78" cy="66" r="5" class="spot"/><circle cx="12" cy="60" r="2"/><circle cx="104" cy="58" r="2"/><circle cx="114" cy="61" r="1.6"/></svg>
+        <div><h3>Jupiter and four of its moons</h3><p>Through the eyepiece it is a small striped disc with tiny dots in a line beside it. Those dots are moons, and they move from hour to hour.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 80c10-30 30-48 52-46-6 14-2 26 8 34-20 4-40 12-60 12z" class="cloud"/><circle cx="62" cy="58" r="2.2"/><circle cx="58" cy="62" r="1.8"/><circle cx="66" cy="63" r="1.8"/><circle cx="61" cy="67" r="1.6"/></svg>
+        <div><h3>The Orion Nebula</h3><p>A grey-green glow under Orion’s belt where new stars are forming. Your eye sees it better if you look slightly to one side of it.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="48" cy="44" r="4"/><circle cx="64" cy="38" r="3.4"/><circle cx="72" cy="52" r="3.6"/><circle cx="56" cy="58" r="3.2"/><circle cx="80" cy="66" r="3"/><circle cx="44" cy="70" r="2.6"/><circle cx="66" cy="78" r="2.4"/></svg>
+        <div><h3>The Pleiades</h3><p>Seven or more blue-white stars in a tight group, best seen in binoculars. You can bring your own; volunteers will show you how to hold them steady.</p></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="night" id="night" aria-labelledby="night-h">
+    <h2 id="night-h">The night</h2>
+    <ol class="timeline">
+      <li><time>6:00 PM</time><span>Buses leave Hebbal flyover bus stop</span></li>
+      <li><time>7:00</time><span>Arrive, find the red-light area, let your eyes adjust (about 20 minutes)</span></li>
+      <li><time>7:30</time><span>A ten-minute walk around the sky with a laser pointer</span></li>
+      <li><time>7:45</time><span>Telescopes open: queue at any one, there is no order</span></li>
+      <li><time>9:00</time><span>Orion is high in the east: best time for the nebula</span></li>
+      <li><time>11:30</time><span>Last buses back to Hebbal</span></li>
+    </ol>
+  </section>
+
+  <section class="bring" id="bring" aria-labelledby="bring-h">
+    <div>
+      <h2 id="bring-h">What to bring</h2>
+      <ul class="list">
+        <li>A sweater or jacket: it gets to about 14°C in January</li>
+        <li>Something to sit on, and water</li>
+        <li>Binoculars if you have them</li>
+        <li>Your phone on its lowest brightness</li>
+      </ul>
+    </div>
+    <aside class="torch" aria-labelledby="torch-h">
+      <h3 id="torch-h">Only red light, please</h3>
+      <p>White light from a phone or torch resets everyone’s night vision for twenty minutes. Cover your torch with red cellophane, or switch your phone to its red filter. This page is red for the same reason.</p>
+    </aside>
+  </section>
+
+  <section class="register" id="register" aria-labelledby="reg-h">
+    <h2 id="reg-h">Register for a bus seat</h2>
+    <p>Free. We send the bus number and a reminder the day before.</p>
+    <form id="reg-form" class="form" novalidate>
+      <label for="f-name">Your name</label>
+      <input id="f-name" name="name" autocomplete="name" required>
+      <label for="f-phone">Phone number <small>for the reminder message</small></label>
+      <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9 +]{10,14}">
+      <p class="error" id="phone-err" hidden>Enter a 10-digit mobile number.</p>
+      <label for="f-people">How many people</label>
+      <select id="f-people" name="people"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select>
+      <button class="btn" type="submit">Book 2 seats</button>
+      <p class="done" id="done" role="status" hidden></p>
+    </form>
+  </section>
+
+  <section class="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Questions</h2>
+    <details><summary>What if it’s cloudy?</summary><p>We decide by 3 PM on the day and message everyone who registered. If it’s off, it moves to Saturday 23 January.</p></details>
+    <details><summary>Is it suitable for small children?</summary><p>Yes, with an adult. There are step stools at every telescope. Bring a blanket; most under-sevens fall asleep by ten.</p></details>
+    <details><summary>Can I drive there myself?</summary><p>Yes. The location is in the reminder message. Turn your headlights off when you reach the field gate, a volunteer will guide you in.</p></details>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Open Sky Night is a made-up event for the sitecraft example. Date, place and numbers are samples.</p>
+</footer>
+<script src="sky.js" defer></script>
+</body>
+</html>

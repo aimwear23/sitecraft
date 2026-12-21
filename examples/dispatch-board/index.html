@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Depot board · Ringroad Couriers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800;900&family=Overpass+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" aria-label="Depot">
+    <p class="depot"><span class="shield" aria-hidden="true">RR</span> Peenya depot</p>
+    <nav aria-label="Sections">
+      <a href="#runs" aria-current="page">Runs today</a>
+      <a href="#vans">Vans</a>
+      <a href="#log">Call log</a>
+    </nav>
+    <p class="clock">Board as of <time id="now" datetime="2026-12-21T15:42">15:42</time></p>
+  </aside>
+
+  <main class="main">
+    <header class="head">
+      <h1>Runs today</h1>
+      <p class="sub">Sorted by what needs you first. Sample data.</p>
+    </header>
+
+    <section class="counts" aria-label="Status counts">
+      <button class="count stuck" data-filter="stuck" aria-pressed="false"><b id="n-stuck">1</b><span>Stuck</span><small>no movement 20+ min</small></button>
+      <button class="count late" data-filter="late" aria-pressed="false"><b id="n-late">2</b><span>Running late</span><small>ETA past slot</small></button>
+      <button class="count ok" data-filter="ok" aria-pressed="false"><b id="n-ok">5</b><span>On time</span><small>&nbsp;</small></button>
+      <button class="count all" data-filter="all" aria-pressed="true"><b>8</b><span>All runs</span><small>3 back at depot</small></button>
+    </section>
+
+    <section class="runs" id="runs" aria-labelledby="runs-h">
+      <h2 id="runs-h" class="sr-only">Runs</h2>
+      <div class="table" role="table" aria-label="Runs">
+        <div class="tr th" role="row">
+          <span role="columnheader">Status</span><span role="columnheader">Route</span><span role="columnheader">Driver</span>
+          <span role="columnheader">Stops</span><span role="columnheader">Back at</span><span role="columnheader">Docket</span><span role="columnheader"><span class="sr-only">Action</span></span>
+        </div>
+        <div id="rows"></div>
+      </div>
+    </section>
+
+    <section class="detail" aria-labelledby="detail-h">
+      <h2 id="detail-h">R7 · Yeshwanthpur loop</h2>
+      <p class="detail-status"><span class="tag stuck">Stuck</span> No movement since 15:19 near Goraguntepalya junction.</p>
+      <ol class="stops" aria-label="Stops on R7">
+        <li class="done"><time>13:05</time> Depot out</li>
+        <li class="done"><time>13:40</time> Mathikere · 3 parcels</li>
+        <li class="done"><time>14:22</time> BEL Road · 1 parcel</li>
+        <li class="here"><time>15:19</time> Goraguntepalya · last ping</li>
+        <li><time>—</time> Yeshwanthpur market · 4 parcels</li>
+        <li><time>—</time> Depot in</li>
+      </ol>
+      <div class="detail-actions">
+        <a class="btn" href="tel:+910000000000">Call Suresh</a>
+        <button class="btn quiet" type="button" id="reassign">Move stops to R3</button>
+      </div>
+    </section>
+
+    <section class="vans" id="vans" aria-labelledby="vans-h">
+      <h2 id="vans-h">Vans</h2>
+      <table>
+        <thead><tr><th scope="col">Van</th><th scope="col">Run</th><th scope="col">Load</th><th scope="col">Fuel</th><th scope="col">Service due</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">KA 04 MK 2231</th><td>R7</td><td>4 of 8 parcels left</td><td>Half</td><td>in 1,200 km</td></tr>
+          <tr><th scope="row">KA 04 MK 2298</th><td>R3</td><td>2 of 10 left</td><td>Quarter</td><td>in 3,400 km</td></tr>
+          <tr><th scope="row">KA 41 AB 0917</th><td>R2</td><td>6 of 9 left</td><td>Full</td><td><strong>overdue</strong></td></tr>
+          <tr><th scope="row">KA 41 AB 0950</th><td>—</td><td>At depot</td><td>Full</td><td>in 5,100 km</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="log" id="log" aria-labelledby="log-h">
+      <h2 id="log-h">Call log</h2>
+      <ul>
+        <li><time>15:30</time> Called Imran (R5): stuck behind a lorry on Tumkur Road, 10 min.</li>
+        <li><time>14:55</time> Customer at Sadashivanagar asked for evening delivery; moved to R4.</li>
+        <li><time>14:10</time> R1 back at depot, all delivered.</li>
+      </ul>
+    </section>
+  </main>
+</div>
+<script src="board.js" defer></script>
+</body>
+</html>
